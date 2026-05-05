@@ -270,4 +270,4 @@ The absolutely recomended distro is [YSWPS](https://wiki.amule.org/wiki/YSWPS). 
 
 # When will next aMule release happen?
 
-Whatever next release, the answer is always the same, it is standard: [Soon](https://wiki.amule.org/wiki/Soon) (suggestion: follow the link).
+Whatever next release, the answer is always the same, it is standard: [Soon](https://github.com/amule-org/amule/wiki/Soon) (suggestion: follow the link).
